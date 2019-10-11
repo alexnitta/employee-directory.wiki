@@ -8,3 +8,5 @@ Additional features may include:
 - User authentication
 - User settings admin
 - Pagination of EmployeeDetails table via GraphQL: https://www.apollographql.com/docs/react/data/pagination/
+- Search for employee
+- Filter EmployeeDetails table by department or office location
