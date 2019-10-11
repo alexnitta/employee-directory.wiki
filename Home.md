@@ -6,4 +6,5 @@ This is a basic implementation of an employee directory. The main goal is to lev
 
 Additional features may include:
 - User authentication
-- Pagination via GraphQL: https://www.apollographql.com/docs/react/data/pagination/
+- User settings administration
+- Pagination of EmployeeDetails table via GraphQL: https://www.apollographql.com/docs/react/data/pagination/
