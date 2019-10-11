@@ -5,6 +5,7 @@ This is a basic implementation of an employee directory. The main goal is to lev
 ## Feature roadmap
 
 Additional features may include:
+- Unit testing
 - User authentication
 - User settings admin
 - Pagination of EmployeeDetails table via GraphQL: https://www.apollographql.com/docs/react/data/pagination/
